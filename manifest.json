@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "url": "https://github.com/alainrc2005/nicadict-data/releases/download/v1/dictionary_full.db.gz",
+  "compressed_bytes": 39271643,
+  "uncompressed_bytes": 95330304,
+  "sha256": "190492f77e1302bd82f1f86f7cad364bfd134e0304b7460462190d06bd95c7f9",
+  "core_entries": 60000,
+  "full_entries": 202980
+}
