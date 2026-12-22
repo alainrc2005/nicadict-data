@@ -1,0 +1,1 @@
+# nicadict-data
